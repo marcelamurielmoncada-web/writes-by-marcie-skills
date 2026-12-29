@@ -32,6 +32,7 @@ Cada skill es una carpeta con un archivo `SKILL.md`: las instrucciones que Claud
 | Skill | Qué hace |
 |---|---|
 | [voc-intelligence](skills/analisis/voc-intelligence/SKILL.md) | Convierte las respuestas de una encuesta en un informe de Voice of Customer en 18 fases: patrones, objeciones, ángulos de copy, Big Idea, banco de copy y las 5 decisiones que tomaría ahora. Las cifras se calculan con código. |
+| [intel-comercial-lanzamientos](skills/analisis/intel-comercial-lanzamientos/SKILL.md) | Captura en la nube lo que pasa en cada clase en vivo de un lanzamiento (YouTube o Zoom) con Supabase y SQL: audiencia minuto a minuto, chat seudonimizado, leads calientes para el equipo comercial y un informe por clase y otro del lanzamiento completo con ventas. |
 
 ### Video
 
