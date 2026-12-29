@@ -4,7 +4,7 @@
 
 # Skills de Claude · Writes by Marcie
 
-Esta es mi colección de skills para Claude. Las escribí para mi trabajo diario como PM de lanzamientos y copywriter, y para mi marca personal, Writes by Marcie.
+Esta es mi colección de skills para Claude. Las escribí para mi trabajo diario como PM de lanzamientos y copywriter.
 
 Cada skill es una carpeta con un archivo `SKILL.md`: las instrucciones que Claude sigue para hacer un trabajo concreto de principio a fin, con criterio, sin inventar datos y con una entrega lista para usar.
 
@@ -21,14 +21,11 @@ Cada skill es una carpeta con un archivo `SKILL.md`: las instrucciones que Claud
 | [agency-pm](skills/lanzamientos/agency-pm/SKILL.md) | Project manager para una agencia de marketing: desglose de tareas con responsables y fechas, briefs de tarea completos, seguimiento, reportes de estado y control de capacidad. |
 | [launch-copywriter](skills/lanzamientos/launch-copywriter/SKILL.md) | Copywriter de respuesta directa para cursos, coaching y membresías. Primero define la estrategia (nivel de consciencia, promesa, big idea, oferta) y después escribe páginas de venta, emails, VSL, webinars y anuncios. |
 
-### Marca personal y contenido
+### Contenido
 
 | Skill | Qué hace |
 |---|---|
-| [wbm-viral-intelligence](skills/marca-y-contenido/wbm-viral-intelligence/SKILL.md) | Informe semanal de tendencias virales de EE.UU. adaptadas a Writes by Marcie: referentes verificados, top 10, oportunidades puntuadas sobre 100 y guiones con 3 ganchos por ángulo. |
 | [content-calendar-strategy](skills/marca-y-contenido/content-calendar-strategy/SKILL.md) | Calendario de contenido de 90 días para freelancers y consultores que venden por conversación directa: buyer personas, pilares, ganchos, CTA y KPIs que miden clientes, no seguidores. |
-| [writes-by-marcie-video-kit-v2](skills/marca-y-contenido/writes-by-marcie-video-kit-v2/SKILL.md) | El kit de video de mi marca en su versión actual: Logo Wink, intros, transiciones, subtítulos, sonido de marca y recetas de edición solo con código (ffmpeg + Python). |
-| [writes-by-marcie-video-kit](skills/marca-y-contenido/writes-by-marcie-video-kit/SKILL.md) | La primera versión del kit, con la especificación completa: presets de color, animaciones, textos, zonas seguras y plantilla maestra. La v2 la reemplaza en lo que cambia. |
 
 ### Análisis
 
