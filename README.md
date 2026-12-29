@@ -21,12 +21,6 @@ Cada skill es una carpeta con un archivo `SKILL.md`: las instrucciones que Claud
 | [agency-pm](skills/lanzamientos/agency-pm/SKILL.md) | Project manager para una agencia de marketing: desglose de tareas con responsables y fechas, briefs de tarea completos, seguimiento, reportes de estado y control de capacidad. |
 | [launch-copywriter](skills/lanzamientos/launch-copywriter/SKILL.md) | Copywriter de respuesta directa para cursos, coaching y membresías. Primero define la estrategia (nivel de consciencia, promesa, big idea, oferta) y después escribe páginas de venta, emails, VSL, webinars y anuncios. |
 
-### Contenido
-
-| Skill | Qué hace |
-|---|---|
-| [content-calendar-strategy](skills/marca-y-contenido/content-calendar-strategy/SKILL.md) | Calendario de contenido de 90 días para freelancers y consultores que venden por conversación directa: buyer personas, pilares, ganchos, CTA y KPIs que miden clientes, no seguidores. |
-
 ### Análisis
 
 | Skill | Qué hace |
